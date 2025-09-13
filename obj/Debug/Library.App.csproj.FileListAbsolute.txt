@@ -1,0 +1,16 @@
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\bin\Debug\Library.App.exe.config
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\bin\Debug\Library.App.exe
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\bin\Debug\Library.App.pdb
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.csproj.AssemblyReference.cache
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.MainForm.resources
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.BooksForm.resources
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.BookEditForm.resources
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.UsersForm.resources
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.UserEditForm.resources
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.LoansForm.resources
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.DashboardForm.resources
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.csproj.GenerateResource.cache
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.csproj.CoreCompileInputs.cache
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.exe
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.pdb
+C:\Users\danil\OneDrive\Escritorio\LibraryWinForms48_single\Library.App\obj\Debug\Library.App.exe.config
